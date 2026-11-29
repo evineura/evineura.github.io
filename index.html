@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evineura Lab</title>
+<meta name="description" content="Evineura is a student-led research lab working on AI perception safety: testing, guarding and verifying how robots, vision-language models and visual media systems see.">
+<link rel="canonical" href="https://evineura.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Evineura">
+<meta property="og:title" content="Evineura: trustworthy perception for AI that sees">
+<meta property="og:description" content="Research on testing, guarding and verifying machine perception, for robots, multimodal models and visual media.">
+<meta property="og:url" content="https://evineura.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05070c">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Evineura">
+<meta name="keywords" content="Evineura, AI safety, perception safety, robot perception, computer vision, vision-language models, uncertainty, conformal prediction, deepfake forensics, AI audit, research lab India">
+<meta property="og:locale" content="en_IN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='7' fill='%2305070c'/%3E%3Ccircle cx='15' cy='15' r='10' fill='none' stroke='%232f6bff' stroke-width='2'/%3E%3Ccircle cx='15' cy='15' r='4.5' fill='%238ec5ff'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "ResearchOrganization", "@id": "https://evineura.github.io/#org", "name": "Evineura", "alternateName": ["Evineura Lab", "HaloMind Research"], "url": "https://evineura.github.io/", "description": "Student-led research lab on AI perception safety: robust perception and red-teaming, runtime uncertainty, anomaly and manipulation detection, and audits of vision systems.", "email": "halomind.research.group@gmail.com", "foundingDate": "2026", "areaServed": "Worldwide", "address": {"@type": "PostalAddress", "addressRegion": "Sikkim", "addressCountry": "IN"}, "sameAs": ["https://www.linkedin.com/company/halomind-research/"], "knowsAbout": ["AI safety", "perception safety", "robot perception", "computer vision", "vision-language models", "uncertainty quantification", "conformal prediction", "media forensics", "model evaluation"], "founder": [{"@id": "https://evineura.github.io/#latchan"}, {"@id": "https://evineura.github.io/#aman"}]}, {"@type": "WebSite", "@id": "https://evineura.github.io/#site", "url": "https://evineura.github.io/", "name": "Evineura", "inLanguage": "en-IN", "publisher": {"@id": "https://evineura.github.io/#org"}}, {"@type": "Person", "@id": "https://evineura.github.io/#latchan", "name": "Latchan Chhetri", "jobTitle": "Co-founder & Lead Researcher", "worksFor": {"@id": "https://evineura.github.io/#org"}}, {"@type": "Person", "@id": "https://evineura.github.io/#aman", "name": "Aman Kumar", "jobTitle": "Co-founder & Lead Researcher", "worksFor": {"@id": "https://evineura.github.io/#org"}}, {"@type": "Person", "@id": "https://evineura.github.io/#ayush", "name": "Ayush Anand", "jobTitle": "Researcher", "worksFor": {"@id": "https://evineura.github.io/#org"}}, {"@type": "Person", "@id": "https://evineura.github.io/#dishant", "name": "Dishant Das", "jobTitle": "Researcher", "worksFor": {"@id": "https://evineura.github.io/#org"}}, {"@type": "ScholarlyArticle", "headline": "Attention-Enhanced Swin Transformers for Robust Brain Tumor Classification Under Patient-Level Data Splitting", "url": "https://doi.org/10.1109/GCON69192.2026.11648823", "datePublished": "2026", "publisher": {"@id": "https://evineura.github.io/#org"}}, {"@type": "ScholarlyArticle", "headline": "Optimizing Deep Learning for Brain Tumor Classification: A Comparative Ablation Study of Preprocessing and Augmentation Strategies", "url": "https://doi.org/10.1109/GCON69192.2026.11649062", "datePublished": "2026", "publisher": {"@id": "https://evineura.github.io/#org"}}, {"@type": "ScholarlyArticle", "headline": "Trust, but Verify: Epistemic Uncertainty-Gated Pseudo-Labeling for Safer Semi-Supervised Malaria Screening", "url": "https://www.biorxiv.org/content/10.64898/2026.10.13.758712v1", "datePublished": "2026", "publisher": {"@id": "https://evineura.github.io/#org"}}, {"@type": "ScholarlyArticle", "headline": "DVARA: Frequency Gates for Adapting Frozen Underwater Image Enhancement Networks", "url": "https://doi.org/10.20944/preprints202610.1474.v1", "datePublished": "2026", "publisher": {"@id": "https://evineura.github.io/#org"}}, {"@type": "ScholarlyArticle", "headline": "Slice, Subtract, Segment: Efficient 2D and Physiologically Informed 3D Brain Tumor Segmentation", "url": "https://www.biorxiv.org/content/10.64898/2026.10.04.756528v1", "datePublished": "2026", "publisher": {"@id": "https://evineura.github.io/#org"}}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a research lab's front door, calm, exact and confident
+   IDEA   a perception readout: what a robot's sensor sees, with the part it should not trust boxed and flagged
+   PICTURE a live point-cloud scan (ground rings + object) where a degraded sector is detected, bracketed and counted
+   COLOUR black ground, electric blue lead, sky blue support, one coral alert for "flagged"; fixed palette (named mood)
+   TYPE   Space Grotesk 600 display + Inter text
+   LAYOUT laptop: title band across the top, scan full-bleed beneath with readouts in its quiet corners; phone: title, scan, buttons */
+:root{color-scheme:dark;--bg:#05070c;--bg2:#0a0f1a;--panel:#0d1424;--line:#1c2740;--ink:#eef3ff;--mute:#9aa8c4;--blue:#2f6bff;--sky:#8ec5ff;--alert:#ff6a55}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sky)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,84px);font-weight:600}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:600}
+h3{font-size:22px;font-weight:600}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:600 21px "Space Grotesk",sans-serif;letter-spacing:-.02em}
+.links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.links a{color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
+.links a:hover{color:var(--ink);background:var(--panel)}
+.hero{padding-top:clamp(40px,6vw,88px);padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:end}
+.hero .lead{margin-top:22px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--ink);background:var(--panel)}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:hover{border-color:var(--sky)}
+.modal{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;color:var(--mute);font-size:14px}
+.modal span{border:1px solid var(--line);border-radius:99px;padding:5px 12px}
+.scan{position:relative;height:clamp(340px,46vw,560px);margin-top:40px;border-top:1px solid var(--line);background:radial-gradient(ellipse at 50% 60%,#0c1a3a 0%,var(--bg) 68%)}
+.scan canvas{position:absolute;inset:0;width:100%;height:100%}
+.read{position:absolute;font-size:14px;background:color-mix(in srgb,var(--bg) 78%,transparent);border:1px solid var(--line);border-radius:10px;padding:10px 14px;line-height:1.45}
+.read b{font:600 22px "Space Grotesk",sans-serif;display:block;color:var(--ink)}
+.r1{left:max(5vw,16px);bottom:24px}
+.r2{right:max(5vw,16px);top:24px;color:var(--mute)}
+.r2 b{color:var(--alert)}
+.note{position:absolute;right:max(5vw,16px);bottom:24px;font-size:13px;color:var(--mute)}
+.mission{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.domains{display:grid;gap:12px}
+.dom{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--bg2)}
+.dom .tag{font-size:13px;color:var(--sky);white-space:nowrap}
+.dom.primary{border-color:var(--blue);background:linear-gradient(120deg,#0e1d45,var(--bg2))}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.sec-head .lead{max-width:52ch}
+#research{background:var(--bg2);border-block:1px solid var(--line)}
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pill{display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;padding:26px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
+.pill svg{width:120px;height:120px}
+.pill .q{color:var(--ink);font-size:17px;margin:10px 0 12px}
+.pill ul{margin:0;padding-left:18px;color:var(--mute)}
+.pill .meta{margin-top:14px;font-size:14px;color:var(--mute)}
+.pill .meta b{color:var(--sky);font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--mute);font:500 15px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.pubs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pubs li{display:grid;grid-template-columns:200px minmax(0,1fr) 110px;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pubs .ven{color:var(--sky);font-weight:600;font-size:15px}
+.pubs .ven small{display:block;color:var(--mute);font-weight:400;font-size:13px}
+.pubs .t{font-weight:600;font-size:17px}
+.pubs .au{color:var(--mute);font-size:15px;margin-top:4px}
+.pubs .lk{text-align:right;font-size:14px}
+.pubs .pt{font-size:13px;color:var(--mute);text-align:right}
+.fine{font-size:14px;color:var(--mute);margin-top:18px}
+#people{background:var(--bg2);border-block:1px solid var(--line)}
+.group{margin-top:36px}
+.group h3{font-size:18px;color:var(--mute);font-weight:500;margin-bottom:14px}
+.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{display:flex;gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.av{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:600 18px "Space Grotesk",sans-serif;background:linear-gradient(140deg,var(--blue),#0b1f55);color:#fff}
+.card .n{font-weight:600}
+.card .r{font-size:14px;color:var(--mute)}
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;border:1px solid var(--blue);display:grid;place-items:center;color:var(--sky);font:600 17px "Space Grotesk",sans-serif}
+.steps b{display:block}
+.steps span{color:var(--mute);font-size:15px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:8px}
+.rule{padding:20px;border-radius:14px;border:1px solid var(--line);background:var(--bg2)}
+.rule b{display:block;font-family:"Space Grotesk",sans-serif;font-size:18px;margin-bottom:6px}
+.rule span{color:var(--mute);font-size:15px}
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.news time{color:var(--sky);font-weight:600;white-space:nowrap}
+.view{display:none}.view.on{display:block}
+.links a[aria-current=page]{color:#fff;background:var(--blue)}
+.teaser{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tz{display:block;padding:22px;border-radius:16px;border:1px solid var(--line);background:var(--panel);text-decoration:none;color:var(--ink)}
+.tz:hover{border-color:var(--sky)}
+.tz b{display:block;font:600 24px 'Space Grotesk',sans-serif;color:var(--sky);margin-bottom:6px}
+.tz span{color:var(--mute);font-size:15px}
+.pagehead{padding-bottom:0}
+.cta{background:linear-gradient(120deg,var(--blue),#0a2a8a);border-radius:22px;padding:clamp(28px,5vw,56px);display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.cta p{color:#dbe6ff;margin-top:12px;max-width:52ch}
+.cta .btn{background:#fff;color:#0a1b4d;border-color:#fff}
+footer{border-top:1px solid var(--line);padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:900px){.hero .top,.mission,.join{grid-template-columns:minmax(0,1fr)}.pillars{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.teaser{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.links{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}.links a{flex:none}.pill{grid-template-columns:minmax(0,1fr)}.pill svg{width:84px;height:84px}.pubs li{grid-template-columns:minmax(0,1fr);gap:6px}.pubs .lk,.pubs .pt{text-align:left}.r2{top:14px}.note{display:none}.news li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<noscript><p style="padding:16px">Evineura is a student-led research lab on AI perception safety. Enable JavaScript to browse the pages, or email halomind.research.group@gmail.com.</p></noscript>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Evineura home">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#2f6bff" stroke-width="2"/><circle cx="15" cy="15" r="5.5" fill="#8ec5ff"/><path d="M4 15h4M22 15h4M15 4v4M15 22v4" stroke="#2f6bff" stroke-width="2"/></svg>
+      Evineura
+    </a>
+    <div class="links">
+      <a href="#home">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#people">People</a><a href="#join">Join</a><a href="#conduct">Research conduct</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="view" id="v-home">
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Trust what machines see.</h1>
+        <p class="lead">Evineura is a research lab working on perception safety. We study how robots, vision-language models and visual-media systems fail when what they see is damaged, shifted or manipulated, and we build methods that test them, flag the failure, and say when not to act.</p>
+      </div>
+      <div>
+        <div class="btns"><a class="btn main" href="#research">Explore our research</a><a class="btn" href="#join">Join the lab</a></div>
+        <div class="modal" aria-label="Modalities we work on"><span>Images</span><span>Video</span><span>Vision-language models</span><span>Robot perception</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scan" aria-label="Illustration: a point-cloud scan of an object with an orbiting moon; points in a degraded sensor sector are detected, boxed and flagged as low confidence">
+    <canvas id="cv"></canvas>
+    <div class="read r1">Points the model trusts<b id="ok">—</b></div>
+    <div class="read r2">Degraded sector, flagged<b id="bad">—</b>Action: slow down and re-scan</div>
+    <div class="note">Illustration, not a measured result</div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap mission">
+    <div>
+      <h2>Perception is where physical AI breaks first.</h2>
+      <p class="lead" style="margin-top:20px">A robot or a vision model acts on what it sees. Dust, low light, murky water, a damaged object or an edited frame can make it confidently wrong. Our work asks three questions about every system: how does it fail, does it know when it has failed, and would its output hold up when someone has to rely on it?</p>
+    </div>
+    <div class="domains">
+      <div class="dom primary"><span class="tag">Primary focus</span><div><h3>Robotics and physical AI</h3><p class="lead" style="font-size:16px;margin-top:6px">Perception safety for robots, drones and autonomous inspection, studied in simulation, on public robot datasets and with partner labs.</p></div></div>
+      <div class="dom"><span class="tag">Test bed</span><div><h3>Harsh environments</h3><p class="lead" style="font-size:16px;margin-top:6px">Underwater, low light, weather and physically damaged objects, where sensing degrades the most.</p></div></div>
+      <div class="dom"><span class="tag">Supporting line</span><div><h3>Visual media</h3><p class="lead" style="font-size:16px;margin-top:6px">Finding edited and synthetic images and video, and auditing the detectors that claim to do it.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>What we work on</h2><a class="btn" href="#research">All four pillars</a></div>
+    <div class="teaser" id="teaser"></div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap mission">
+    <div><h2>News</h2><p class="lead" style="margin-top:20px">Formerly HaloMind Research. Papers published under that name keep their original affiliation.</p></div>
+    <ul class="news">
+      <li><time>Nov 2026</time><span>HaloMind Research becomes Evineura, with a new focus on AI perception safety.</span></li>
+      <li><time>2026</time><span>SPECTRAFORGE accepted at IEEE DSAA 2026 as a short oral.</span></li>
+      <li><time>2026</time><span>Oral presentations at IEEE SPACE 2026 and ICCI 2026.</span></li>
+      <li><time>2026</time><span>Papers at ACM ICVGIP 2026 and two at IEEE GCON 2026.</span></li>
+    </ul>
+  </div>
+</section>
+<section class="band" style="padding-top:0">
+  <div class="wrap cta">
+    <div><h2>Work with us</h2><p>Research collaborations, internships and questions about our work are all welcome.</p></div>
+    <div class="btns"><a class="btn" href="#join">Join the lab</a><a class="btn" href="#contact">Contact</a></div>
+  </div>
+</section>
+</div>
+
+<div class="view" id="v-research">
+<section class="band" id="research">
+  <div class="wrap">
+    <div class="sec-head">
+      <h1>Four research pillars</h1>
+      <p class="lead">Each pillar is a line of research with its own lead. Together they cover a system's life: before deployment, while it runs, and when its output is used as evidence.</p>
+    </div>
+    <div class="pillars" id="pillars"></div>
+    <div class="sec-head" style="margin-top:72px"><h2>Where we apply them</h2><p class="lead">Robotics leads. The other two domains are where perception degrades most, and where our earlier work sits.</p></div>
+    <div class="domains" id="domains2"></div>
+  </div>
+</section>
+</div>
+
+<div class="view" id="v-publications">
+<section class="band" id="publications">
+  <div class="wrap">
+    <div class="sec-head">
+      <h1>Publications</h1>
+      <p class="lead">Lab papers and preprints. Work under double-blind review is not listed until it is decided.</p>
+    </div>
+    <div class="chips" role="group" aria-label="Filter by pillar" id="chips"></div>
+    <ul class="pubs" id="pubs"></ul>
+    <p class="fine">* equal contribution. Links point to the published version or preprint where one is available.</p>
+  </div>
+</section>
+</div>
+
+<div class="view" id="v-people">
+<section class="band" id="people">
+  <div class="wrap">
+    <div class="sec-head">
+      <h1>People</h1>
+      <p class="lead">A student-led lab with faculty advisors. Authorship on our papers follows contribution, and each paper carries a contribution statement.</p>
+    </div>
+    <div id="groups"></div>
+  </div>
+</section>
+</div>
+
+<div class="view" id="v-join">
+<section class="band" id="join">
+  <div class="wrap join">
+    <div>
+      <h1>Join as a research intern</h1>
+      <p class="lead" style="margin-top:20px">We take students in term-based cohorts. Interns work on benchmarks, comparative studies and reproductions, supervised by a lead researcher, with a clear path to co-authoring a paper. Internships are currently unpaid. We never charge fees, and authorship is never offered in exchange for anything but the work.</p>
+      <p class="fine">To apply, email <b>halomind.research.group@gmail.com</b> with your name, college and year, GitHub, the pillar you want to work on and your weekly hours.</p>
+    </div>
+    <ol class="steps">
+      <li><div><b>Send one email</b><span>The details listed on the left, and a line on why the pillar interests you.</span></div></li>
+      <li><div><b>One-week trial task</b><span>Reproduce one published baseline and report the numbers you actually got.</span></div></li>
+      <li><div><b>Membership note</b><span>Before day one: how code, ideas and authorship work, and that work may later move into a company.</span></div></li>
+      <li><div><b>Cohort start</b><span>Fixed start and end dates, a named supervisor and a project in one pillar.</span></div></li>
+      <li><div><b>Growing with us</b><span>Strong interns can continue as junior researchers.</span></div></li>
+    </ol>
+  </div>
+</section>
+</div>
+
+<div class="view" id="v-conduct">
+<section class="band" id="conduct" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head"><h1>Research conduct</h1><p class="lead">For a lab that studies trust, these are not optional. Every member agrees to them.</p></div>
+    <div class="rules">
+      <div class="rule"><b>No unmeasured numbers</b><span>Every number comes from a logged run. Placeholders never reach a submission or this website.</span></div>
+      <div class="rule"><b>Credit by contribution</b><span>Authorship follows the work, with a written contribution statement on every paper.</span></div>
+      <div class="rule"><b>Licences checked</b><span>Every dataset and model is used within its licence terms.</span></div>
+      <div class="rule"><b>Clear membership terms</b><span>Members know what happens to their code and ideas before they start.</span></div>
+      <div class="rule"><b>No dual submissions</b><span>One paper, one venue at a time, including checks on whether a workshop is archival.</span></div>
+    </div>
+  </div>
+</section>
+</div>
+
+
+
+<div class="view" id="v-contact">
+<section class="band" id="contact">
+  <div class="wrap cta">
+    <div>
+      <h1>Contact</h1>
+      <p>For research collaborations, internships or questions about our work, email halomind.research.group@gmail.com or message us on LinkedIn.</p>
+    </div>
+    <a class="btn" href="https://www.linkedin.com/company/halomind-research/">Evineura on LinkedIn</a>
+  </div>
+</section>
+<section class="band" style="padding-top:0"><div class="wrap rules">
+  <div class="rule"><b>Email</b><span>halomind.research.group@gmail.com<br>Moving to an evineura.in address in December 2026.</span></div>
+  <div class="rule"><b>LinkedIn</b><span><a href="https://www.linkedin.com/company/halomind-research/">linkedin.com/company/halomind-research</a></span></div>
+  <div class="rule"><b>Internships</b><span>See <a href="#join">Join</a> for what to include in your email.</span></div>
+  <div class="rule"><b>Based in</b><span>Sikkim, India. We work remotely with students and collaborators.</span></div>
+</div></section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Evineura. A student-led research lab, India.</span>
+    <span>halomind.research.group@gmail.com · <a href="https://www.linkedin.com/company/halomind-research/">LinkedIn</a></span>
+  </div>
+</footer>
+
+<script>
+{
+const P={
+ test:{name:"Test",title:"Robust perception and red-teaming",q:"How does perception break under dust, low light, water, blur, damage and deliberate attack?",items:["Stress benchmarks for vision-language models and robot perception","Adversarial patches and visual prompt injection","Evaluation under distribution shift"],lead:"Latchan Chhetri"},
+ guard:{name:"Guard",title:"Uncertainty and runtime safety",q:"Does the system know when it cannot see, and does it stop, abstain or hand over?",items:["Calibrated confidence and abstention","Conformal guarantees that survive shift","Small on-device guard models"],lead:"Ayush Anand"},
+ detect:{name:"Detect",title:"Anomaly and manipulation detection",q:"Was this frame edited, or has the stream gone wrong, and how often do we raise a false alarm?",items:["Localising edits in space and time","Sequential detection on video streams with false-alarm control","Editor attribution"],lead:"Aman Kumar, with Latchan Chhetri"},
+ certify:{name:"Certify",title:"Benchmarks and audits",q:"Would this model or detector hold up in front of a regulator, a court or a customer?",items:["Audit protocols and reporting checklists","Leakage-free evaluation and reproductions","Open benchmarks built with our intern program"],lead:"Aman Kumar"}
+};
+const icon=(k)=>{let s=7+k.length*13,o='';for(let i=0;i<46;i++){s=s*16807%2147483647;const a=(s%628)/100;s=s*16807%2147483647;const r=14+(s%40);const x=60+r*Math.cos(a),y=60+r*Math.sin(a);const hot=(k==='guard'||k==='detect')&&x>72&&y<56;o+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${hot?2.6:2}" fill="${hot?'#ff6a55':(i%3?'#8ec5ff':'#2f6bff')}"/>`}
+ const box=k==='test'?'<path d="M30 30h14M30 30v14M90 90H76M90 90V76" stroke="#8ec5ff" stroke-width="2.5" fill="none"/>':k==='guard'?'<path d="M70 32h22v22" stroke="#ff6a55" stroke-width="2.5" fill="none"/>':k==='detect'?'<rect x="68" y="26" width="30" height="30" rx="4" stroke="#ff6a55" stroke-width="2.5" fill="none"/>':'<path d="M38 64l14 14 30-34" stroke="#8ec5ff" stroke-width="3" fill="none"/>';
+ return `<svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#0a1430" stroke="#1c2740"/>${o}${box}</svg>`};
+document.getElementById('pillars').innerHTML=Object.entries(P).map(([k,p])=>`<article class="pill">${icon(k)}<div><h3>${p.name}: ${p.title}</h3><p class="q">${p.q}</p><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><p class="meta">Lead: <b>${p.lead}</b></p></div></article>`).join('');
+
+document.getElementById('teaser').innerHTML=Object.values(P).map(p=>`<a class="tz" href="#research"><b>${p.name}</b><span>${p.title}</span></a>`).join('');
+document.getElementById('domains2').innerHTML=document.querySelector('#v-home .domains').innerHTML;
+const pubs=[
+ {p:"detect",v:"IEEE DSAA 2026",n:"Short oral",t:"SPECTRAFORGE: Domain-Equalized Frequency-Spatial Fusion for Synthetic Dermatology Detection",a:"A. Kumar*, L. Chhetri*, D. Das*"},
+ {p:"guard",v:"ICCI 2026",n:"Oral · Taylor & Francis",t:"Risk-Controlled Urban Change Detection: Conformal Prediction Wrappers for Provable Reliability in High-Resolution Satellite Imagery",a:"A. Mukherjee, A. Kumar, S. Bala, S. R. Varma, A. Anand, H. Das, L. Chhetri"},
+ {p:"guard",v:"ACM ICVGIP 2026",n:"ACM ICPS",t:"Interpretable Solar Panel Defect Detection via Fuzzy Rule Extraction from Hierarchical Vision Models",a:"L. Chhetri*, A. Kumar*, D. Das, P. Ghosal"},
+ {p:"other",v:"IEEE SPACE 2026",n:"Oral · DOI forthcoming",t:"DDV-GNet: High-Throughput Defect Detection for Space Manufacturing via Deep Delta Gated Networks",a:"L. Chhetri, A. Kumar"},
+ {p:"certify",v:"IEEE GCON 2026",n:"",t:"Attention-Enhanced Swin Transformers for Robust Brain Tumor Classification Under Patient-Level Data Splitting",a:"L. Chhetri, A. Datta, P. Ghosal",u:"https://doi.org/10.1109/GCON69192.2026.11648823",l:"DOI"},
+ {p:"certify",v:"IEEE GCON 2026",n:"",t:"Optimizing Deep Learning for Brain Tumor Classification: A Comparative Ablation Study of Preprocessing and Augmentation Strategies",a:"L. Chhetri, A. Kumar",u:"https://doi.org/10.1109/GCON69192.2026.11649062",l:"DOI"},
+ {p:"other",v:"WIN 6.0",n:"Oral · Springer",t:"Intrinsic Neural Firewalls for Cyber-Physical Systems: Robust Anomaly Rejection via Deep Delta Residual Overwrites",a:"R. Das, L. Chhetri, A. Kumar, P. Ghosal"},
+ {p:"guard",v:"bioRxiv",n:"Preprint, 2026",t:"Trust, but Verify: Epistemic Uncertainty-Gated Pseudo-Labeling for Safer Semi-Supervised Malaria Screening",a:"A. Kumar*, A. Anand*, L. Chhetri*",u:"https://www.biorxiv.org/content/10.64898/2026.10.13.758712v1",l:"bioRxiv"},
+ {p:"test",v:"Preprints.org",n:"Preprint, 2026",t:"DVARA: Frequency Gates for Adapting Frozen Underwater Image Enhancement Networks",a:"A. Kumar*, A. Anand*, L. Chhetri",u:"https://doi.org/10.20944/preprints202610.1474.v1",l:"Preprint"},
+ {p:"other",v:"bioRxiv",n:"Preprint, 2026",t:"Slice, Subtract, Segment: Efficient 2D and Physiologically Informed 3D Brain Tumor Segmentation",a:"L. Chhetri*, A. Anand*",u:"https://www.biorxiv.org/content/10.64898/2026.10.04.756528v1",l:"bioRxiv"}
+];
+const names={all:"All",test:"Test",guard:"Guard",detect:"Detect",certify:"Certify",other:"Other work"};
+let cur='all';
+const chips=document.getElementById('chips'),list=document.getElementById('pubs');
+const render=()=>{
+ chips.innerHTML=Object.entries(names).map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${k===cur}">${v}</button>`).join('');
+ list.innerHTML=pubs.filter(x=>cur==='all'||x.p===cur).map(x=>`<li><div class="ven">${x.v}${x.n?`<small>${x.n}</small>`:''}</div><div><div class="t">${x.t}</div><div class="au">${x.a}</div></div><div>${x.u?`<div class="lk"><a href="${x.u}">${x.l}</a></div>`:''}<div class="pt">${names[x.p]}</div></div></li>`).join('');
+};
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.k;render()});
+render();
+
+const people=[
+ {g:"Co-founders and lead researchers",m:[["Latchan Chhetri","Co-founder & Lead Researcher · Test lead"],["Aman Kumar","Co-founder & Lead Researcher · Detect and Certify lead"]]},
+ {g:"Faculty advisors",m:[["Palash Ghosal","Faculty Advisor · SMIT"],["Yogesh","Faculty Advisor · SMIT"]]},
+ {g:"Researchers",m:[["Ayush Anand","Researcher · Guard lead"],["Dishant Das","Researcher"]]},
+ {g:"Affiliated researchers",m:[["Khushi Kumari","Affiliated Researcher"]]},
+ {g:"Junior researchers",m:[["Hrishikesh Das","Junior Researcher"],["Ankona Mukherjee","Junior Researcher"]]}
+];
+const ini=n=>n.split(' ').map(w=>w[0]).slice(0,2).join('');
+document.getElementById('groups').innerHTML=people.map(g=>`<div class="group"><h3>${g.g}</h3><div class="ppl">${g.m.map(([n,r])=>`<div class="card"><div class="av" aria-hidden="true">${ini(n)}</div><div><div class="n">${n}</div><div class="r">${r}</div></div></div>`).join('')}</div></div>`).join('')+`<p class="fine">Research interns, student collaborators and alumni are listed here each term.</p>`;
+
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d'),okEl=document.getElementById('ok'),badEl=document.getElementById('bad');
+let seed=42;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const pts=[];
+const add=(x,y,z,k,extra)=>pts.push({x,y,z,k,sx:(rnd()-.5)*9,sy:(rnd()-.5)*6,sz:(rnd()-.5)*9,j:rnd(),...extra});
+/* k: 0 ground lidar ring, 1 scanned object, 2 moon, 3 moon crater rim */
+for(let r=1;r<=12;r++){const n=36+r*14;for(let i=0;i<n;i++){const a=i/n*Math.PI*2+r*.13;add(Math.cos(a)*r*.4,-1.2,Math.sin(a)*r*.4,0,{a})}}
+const N=1300;for(let i=0;i<N;i++){const y=1-2*(i+.5)/N,rr=Math.sqrt(1-y*y),a=i*2.39996;const w=1+.025*Math.sin(a*5+y*9);add(Math.cos(a)*rr*w,y*w,Math.sin(a)*rr*w,1)}
+const craters=[[.9,.3,.2,.42],[-.4,.8,.3,.36],[.1,-.6,.75,.3],[-.7,-.3,-.5,.4],[.3,.2,-.9,.28]].map(([x,y,z,r])=>{const l=Math.hypot(x,y,z);return[x/l,y/l,z/l,r]});
+const M=700;for(let i=0;i<M;i++){const y=1-2*(i+.5)/M,rr=Math.sqrt(1-y*y),a=i*2.39996,x=Math.cos(a)*rr,z=Math.sin(a)*rr;let k=2,skip=false;
+ for(const c of craters){const d=Math.acos(Math.max(-1,Math.min(1,x*c[0]+y*c[1]+z*c[2])));if(d<c[3]*.72){skip=true;break}if(d<c[3])k=3}
+ if(!skip)add(x,y,z,k)}
+const W0={w:0,h:0};let t=.6,beam=0,tiltT=.3,tilt=.3,yawT=0,yaw=0,start=performance.now(),box=null,lastRead=0;
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const size=()=>{const d=Math.min(devicePixelRatio||1,2);W0.w=cv.clientWidth;W0.h=cv.clientHeight;cv.width=W0.w*d;cv.height=W0.h*d;ctx.setTransform(d,0,0,d,0,0)};
+const ro=new ResizeObserver(()=>{size();draw(performance.now())});ro.observe(cv);
+cv.parentElement.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();yawT=((e.clientX-r.left)/r.width-.5)*.5;tiltT=.3+((e.clientY-r.top)/r.height-.5)*.22});
+cv.parentElement.addEventListener('pointerleave',()=>{yawT=0;tiltT=.3});
+const ease=x=>1-(1-x)**3;
+const draw=now=>{
+ const W=W0.w,H=W0.h;if(!W)return;ctx.clearRect(0,0,W,H);
+ const e=still?1:ease(Math.min(1,(now-start)/2200));
+ tilt+=(tiltT-tilt)*.05;yaw+=(yawT-yaw)*.05;
+ const rot=t+yaw,c=Math.cos(rot),s=Math.sin(rot),ct=Math.cos(tilt),st=Math.sin(tilt),f=Math.min(W*.5,H*1.05);
+ const orb=t*2.4,mc=[Math.cos(orb)*2.05,.45+.22*Math.sin(orb*.5),Math.sin(orb)*2.05],ms=.34,spin=t*3,cs=Math.cos(spin),ss=Math.sin(spin);
+ let ok=0,bad=0,mnx=1e9,mny=1e9,mxx=-1e9,mxy=-1e9;const out=[];
+ for(const p of pts){
+  let x=p.x,y=p.y,z=p.z;
+  if(p.k>=2){const x1=x*cs-z*ss,z1=x*ss+z*cs;x=mc[0]+x1*ms;y=mc[1]+y*ms;z=mc[2]+z1*ms}
+  x=p.sx+(x-p.sx)*e;y=p.sy+(y-p.sy)*e;z=p.sz+(z-p.sz)*e;
+  const xr=x*c-z*s,zr=x*s+z*c,y2=y*ct-zr*st,z2=y*st+zr*ct+5.2;if(z2<.5)continue;
+  const deg=p.k>0&&e>.98&&xr>.3&&y>-.25;
+  let X=W/2+xr*f/z2,Y=H*.5-y2*f/z2;
+  if(deg){X+=(rnd()-.5)*5;Y+=(rnd()-.5)*5;bad++;mnx=Math.min(mnx,X);mny=Math.min(mny,Y);mxx=Math.max(mxx,X);mxy=Math.max(mxy,Y)}else if(p.k>0)ok++;
+  let glow=0;if(p.k===0){const d=Math.abs(((p.a-beam)%(Math.PI*2)+Math.PI*3)%(Math.PI*2)-Math.PI);glow=Math.max(0,1-d/.5)}
+  out.push([X,Y,z2,p.k,deg,glow]);
+ }
+ out.sort((a,b)=>b[2]-a[2]);
+ for(const [X,Y,z2,k,deg,glow] of out){
+  const dep=Math.max(.18,Math.min(1,(7.4-z2)/3.4));
+  ctx.globalAlpha=deg?.9:k===0?Math.min(1,dep*.55+glow*.6):dep;
+  ctx.fillStyle=deg?'#ff6a55':k===0?(glow>.2?'#cfe6ff':'#2f6bff'):k===1?'#8ec5ff':k===3?'#ffffff':'#c9d6ee';
+  const r=(deg?1.8:k===0?1.1+glow:k===3?1.9:1.6)*(6/z2);ctx.fillRect(X-r/2,Y-r/2,r,r);
+ }
+ ctx.globalAlpha=1;
+ if(bad>25){const pad=14,tb=[mnx-pad,mny-pad,mxx+pad,mxy+pad];box=box?box.map((v,i)=>v+(tb[i]-v)*.12):tb}else box=null;
+ if(box){const [x0,y0,x1,y1]=box,L=20;ctx.strokeStyle='#ff6a55';ctx.lineWidth=2;ctx.beginPath();
+  [[x0,y0,1,1],[x1,y0,-1,1],[x0,y1,1,-1],[x1,y1,-1,-1]].forEach(([x,y,dx,dy])=>{ctx.moveTo(x+dx*L,y);ctx.lineTo(x,y);ctx.lineTo(x,y+dy*L)});ctx.stroke();
+  ctx.font='600 13px Inter,sans-serif';ctx.fillStyle='#ff6a55';ctx.fillText('low confidence',x0,Math.max(14,y0-8))}
+ if(now-lastRead>250&&e>.98){lastRead=now;const tot=ok+bad||1;okEl.textContent=Math.round(ok/tot*100)+'%';badEl.textContent=Math.round(bad/tot*100)+'% of points'}
+};
+const loop=now=>{if(document.getElementById('v-home').classList.contains('on')){t+=.0035;beam+=.03;draw(now)}requestAnimationFrame(loop)};
+size();draw(performance.now()+9999);if(!still)requestAnimationFrame(loop);
+const views=['home','research','publications','people','join','conduct','contact'];
+const route=()=>{const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'home';
+ views.forEach(n=>document.getElementById('v-'+n).classList.toggle('on',n===v));
+ document.querySelectorAll('.links a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ const D={home:'Evineura is a research lab on AI perception safety for robots, vision-language models and visual media.',research:'Four research pillars: Test, Guard, Detect and Certify, applied to robotics, harsh environments and visual media.',publications:'Papers and preprints from Evineura on robust perception, uncertainty, forensics and honest evaluation.',people:'The founders, faculty advisors and researchers of Evineura.',join:'Join Evineura as a research intern: how cohorts, trial tasks and authorship work.',conduct:'The research conduct rules every Evineura member follows.',contact:'Contact Evineura for research collaborations and internships.'};
+ document.querySelector('meta[name=description]').setAttribute('content',D[v]);
+ document.title=v==='home'?'Evineura Lab':'Evineura · '+document.querySelector('#v-'+v+' h1').textContent;
+ window.scrollTo(0,0);};
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
