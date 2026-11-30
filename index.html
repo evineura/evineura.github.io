@@ -267,15 +267,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="wrap join">
     <div>
       <h1>Join as a research intern</h1>
-      <p class="lead" style="margin-top:20px">We take students in term-based cohorts. Interns work on benchmarks, comparative studies and reproductions, supervised by a lead researcher, with a clear path to co-authoring a paper. Internships are currently unpaid. We never charge fees, and authorship is never offered in exchange for anything but the work.</p>
-      <p class="fine">To apply, email <b>evineura@gmail.com</b> with your name, college and year, GitHub, the pillar you want to work on and your weekly hours.</p>
+      <p class="lead" style="margin-top:20px">We welcome students who want to work on AI perception safety. New members start in our Certify pillar, building benchmarks and testing models, under a lead researcher. Members who show the capability can move on to the Test, Guard or Detect pillars.</p>
+      <div class="rule" style="margin-top:28px">
+        <b>How to apply</b>
+        <span>Email <a href="mailto:evineura@gmail.com">evineura@gmail.com</a> with your CV attached. In the email, tell us about your experience and how you would contribute to the lab.</span>
+        <span style="display:block;margin-top:10px">evineura@gmail.com</span>
+      </div>
+      <p class="fine">Internships are currently unpaid. We never charge fees, and authorship is earned only through the work.</p>
     </div>
     <ol class="steps">
-      <li><div><b>Send one email</b><span>The details listed on the left, and a line on why the pillar interests you.</span></div></li>
-      <li><div><b>One-week trial task</b><span>Reproduce one published baseline and report the numbers you actually got.</span></div></li>
-      <li><div><b>Membership note</b><span>Before day one: how code, ideas and authorship work, and that work may later move into a company.</span></div></li>
-      <li><div><b>Cohort start</b><span>Fixed start and end dates, a named supervisor and a project in one pillar.</span></div></li>
-      <li><div><b>Growing with us</b><span>Strong interns can continue as junior researchers.</span></div></li>
+      <li><div><b>Email us with your CV</b><span>Your CV attached, and a short note on your experience and how you would help the lab.</span></div></li>
+      <li><div><b>Profile review</b><span>We read every application and evaluate it on your profile and past work.</span></div></li>
+      <li><div><b>Start in the Certify pillar</b><span>Selected members begin with benchmarks and model testing, guided by a lead researcher.</span></div></li>
+      <li><div><b>Grow into other pillars</b><span>Members who show the capability can move to Test, Guard or Detect.</span></div></li>
     </ol>
   </div>
 </section>
@@ -311,7 +315,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <section class="band" style="padding-top:0"><div class="wrap rules">
   <div class="rule"><b>Email</b><span>evineura@gmail.com</span></div>
   <div class="rule"><b>LinkedIn</b><span><a href="https://www.linkedin.com/company/halomind-research/">linkedin.com/company/halomind-research</a></span></div>
-  <div class="rule"><b>Internships</b><span>See <a href="#join">Join</a> for what to include in your email.</span></div>
+  <div class="rule"><b>Internships</b><span>Email your CV to evineura@gmail.com. See <a href="#join">Join</a> for details.</span></div>
   <div class="rule"><b>Based in</b><span>Sikkim, India. We work remotely with students and collaborators.</span></div>
 </div></section>
 </div>
@@ -420,7 +424,7 @@ const views=['home','research','publications','people','join','conduct','contact
 const route=()=>{const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'home';
  views.forEach(n=>document.getElementById('v-'+n).classList.toggle('on',n===v));
  document.querySelectorAll('.links a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- const D={home:'Evineura is a research lab on AI perception safety for robots, vision-language models and visual media.',research:'Four research pillars: Test, Guard, Detect and Certify, applied to robotics, harsh environments and visual media.',publications:'Papers and preprints from Evineura on robust perception, uncertainty, forensics and honest evaluation.',people:'The founders, faculty advisors and researchers of Evineura.',join:'Join Evineura as a research intern: how cohorts, trial tasks and authorship work.',conduct:'The research conduct rules every Evineura member follows.',contact:'Contact Evineura for research collaborations and internships.'};
+ const D={home:'Evineura is a research lab on AI perception safety for robots, vision-language models and visual media.',research:'Four research pillars: Test, Guard, Detect and Certify, applied to robotics, harsh environments and visual media.',publications:'Papers and preprints from Evineura on robust perception, uncertainty, forensics and honest evaluation.',people:'The founders, faculty advisors and researchers of Evineura.',join:'Apply to Evineura as a research intern: email your CV to evineura@gmail.com and start with benchmarks and model testing.',conduct:'The research conduct rules every Evineura member follows.',contact:'Contact Evineura for research collaborations and internships.'};
  document.querySelector('meta[name=description]').setAttribute('content',D[v]);
  document.title=v==='home'?'Evineura Lab':'Evineura · '+document.querySelector('#v-'+v+' h1').textContent;
  window.scrollTo(0,0);};
